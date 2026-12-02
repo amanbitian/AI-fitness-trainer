@@ -1,0 +1,23 @@
+# Android Studio and local build state
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+*.iml
+
+# Android packages and signing credentials
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+
+# Python tooling
+__pycache__/
+*.pyc
+.venv/
+
+# Desktop files
+Thumbs.db
+.DS_Store

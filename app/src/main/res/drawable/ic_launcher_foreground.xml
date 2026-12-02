@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android" android:paddingMode="stack">
+    <!-- Fit and center the emblem in the launcher's safe area. The original artwork is also used in Home. -->
+    <item>
+        <inset
+            android:insetLeft="8.33%"
+            android:insetTop="15.74%"
+            android:insetRight="8.33%"
+            android:insetBottom="0.92%">
+            <bitmap android:src="@drawable/fitness_ai_logo" android:gravity="fill" />
+        </inset>
+    </item>
+    <!-- Hide the wordmark at icon size because the launcher supplies its own text label. -->
+    <item>
+        <inset android:insetTop="77.7%" android:drawable="@color/fitness_ai_icon_background" />
+    </item>
+</layer-list>
